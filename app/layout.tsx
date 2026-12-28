@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Abir Mondal — Software Engineer",
-  description: "Abir Mondal is a 2027 Computer Science undergraduate in Kolkata, India, building full-stack applications, backend systems and AI-powered products.",
+  description: "Abir Mondal is a 2027 Computer Science undergraduate and Software Engineer Intern building full-stack applications, backend systems and AI-powered products.",
   openGraph: {
     title: "Abir Mondal — Software Engineer",
     description: "Building software. Exploring intelligence.",
